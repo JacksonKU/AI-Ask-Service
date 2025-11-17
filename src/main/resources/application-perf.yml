@@ -1,0 +1,11 @@
+app:
+  perfMode: true
+
+# 压测时先关掉你自定义的限流切面（否则会把 QPS 卡到 20/min）
+ratelimit:
+  enabled: false
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
